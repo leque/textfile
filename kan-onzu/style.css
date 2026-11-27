@@ -1,0 +1,195 @@
+/* スクロール用に余白を確保 */
+body {
+    padding-bottom: 100vh;
+    padding-bottom: 100dvh;
+}
+
+.転図 {
+    line-height: 1.8;
+    border-collapse: collapse;
+    margin-top: 2em;
+    font-size: 14px;
+}
+
+.転図 th,
+.転図 td {
+    padding: 0.125em;
+}
+
+.転図 td {
+    text-align: center;
+    border-width: 0;
+    width: 2em;
+    height: 2em;
+}
+
+.転図 tbody th {
+    border-width: 0 1px;
+}
+
+.転図 tr:first-child th,
+.転図 tr:first-child td {
+    border-top-width: 1px;
+}
+
+.転図>thead>tr:nth-child(2) th {
+    border-width: 0;
+}
+
+.声母 th {
+    border-width: 0 1px;
+}
+
+.声母:nth-child(3) th {
+    border-top-width: 1px;
+}
+
+.転図>thead>tr:nth-child(2) th:nth-child(1),
+.転図>thead>tr:nth-child(2) th:nth-child(3),
+.転図>thead>tr:nth-child(2) th:nth-child(8),
+.転図>thead>tr:nth-child(2) th:nth-child(13),
+.転図>thead>tr:nth-child(2) th:nth-child(18),
+.転図>thead>tr:nth-child(2) th:nth-child(23),
+.転図>thead>tr:nth-child(2) th:nth-child(27),
+.転図>thead>tr:nth-child(2) th:nth-child(31),
+.転図>thead>tr:nth-child(2) th:nth-child(35),
+.転図>thead>tr:nth-child(2) th:nth-child(39) {
+    border-left-width: 1px;
+}
+
+.転図>tbody>tr:nth-child(1) td:nth-child(3),
+.転図>tbody>tr:nth-child(1) td:nth-child(5),
+.転図>tbody>tr:nth-child(1) td:nth-child(10),
+.転図>tbody>tr:nth-child(1) td:nth-child(15),
+.転図>tbody>tr:nth-child(1) td:nth-child(20),
+.転図>tbody>tr:nth-child(1) td:nth-child(25),
+.転図>tbody>tr:nth-child(1) td:nth-child(29),
+.転図>tbody>tr:nth-child(1) td:nth-child(33),
+.転図>tbody>tr:nth-child(1) td:nth-child(37),
+.転図>tbody>tr:nth-child(1) td:nth-child(41),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(2),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(4),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(9),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(14),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(19),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(24),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(28),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(32),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(36),
+.転図>tbody>tr:nth-child(n+2) td:nth-child(40) {
+    border-right-width: 1px;
+}
+
+.声調 {
+    font-size: 75%;
+}
+
+.等 {
+    width: 1em;
+}
+
+.字 {
+    ruby-position: under;
+}
+
+.enclosed {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 1em;
+    height: 1em;
+    box-sizing: border-box;
+
+    border-radius: 50%;
+    background: black;
+    color: white;
+
+    line-height: 1;
+}
+
+.enclosed>span {
+    scale: 0.8;
+}
+
+#site-nav {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+}
+
+/* ハンバーガーボタン */
+#menu-toggle {
+    display: block;
+    margin-left: auto;
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* メニュー本体 */
+#menu-panel {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+
+    width: min(10rem, calc(100vw - 2rem));
+    max-height: calc(100vh - 8rem);
+    max-height: calc(100dvh - 8rem);
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 15%);
+    padding: 1.5rem 1rem;
+    padding-left: 0;
+}
+
+#menu-panel ul {
+    list-style-type: none;
+    padding: 0 0 0 2rem;
+    margin: 0;
+}
+
+#menu-panel li+li {
+    margin-top: 0.5rem;
+}
+
+.section-nav a:link,
+.section-nav a:visited,
+#menu-panel a:link,
+#menu-panel a:visited {
+    color: blue;
+}
+
+/* hidden 属性を確実に反映 */
+#menu-panel[hidden] {
+    display: none;
+}
+
+#menu-panel li.active {
+    background-color: #e8f0fe;
+    font-weight: bold;
+}
+
+#menu-panel li.active {
+    box-shadow: -2rem 0 0 #e8f0fe;
+}
+
+.section-nav a,
+.section-nav span {
+    display: inline-block;
+    min-width: 24px;
+    min-height: 24px;
+    text-align: center;
+}
+
+.section-nav {
+    display: flex;
+    gap: 4px;
+}
