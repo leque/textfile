@@ -1,5 +1,5 @@
-/* スクロール用に余白を確保 */
 body {
+    /* スクロール用に余白を確保 */
     padding-bottom: 100vh;
     padding-bottom: 100dvh;
 }
@@ -123,6 +123,12 @@ body {
 #menu-toggle {
     appearance: none;
     -webkit-appearance: none;
+
+    color: #212529;
+
+    border-color: #666;
+    border-radius: 0.25rem;
+    border-width: 1px;
 
     display: flex;
     align-items: center;
