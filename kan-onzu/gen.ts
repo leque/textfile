@@ -3,7 +3,7 @@ import * as csv from "jsr:@std/csv";
 export type zi_ = { 聲母: string, 韻母: string, 等呼: string, 類: string, 開合: string, 聲調: string, }
 export type zi = { 小韻: string, 字: string, 漢音: string } & zi_
 
-const cols = [...'日來以云影匣曉邪心從清精船書常昌章俟生崇初莊明並滂幫泥定透端娘澄徹知疑群溪見'];
+const cols = [...'日來以云影匣曉俟生崇初莊船書常昌章邪心從清精疑群溪見娘澄徹知泥定透端明並滂幫'];
 
 const main = async () => {
     const data = csv.parse(await Deno.readTextFile("data.csv"), { skipFirstRow: true, strip: true }) as zi[];
@@ -56,13 +56,13 @@ ${rows}
       <td colspan="3" rowspan="2">${摂}</td>
       <th colspan="2">舌音歯</th>
       <th colspan="5">喉音</th>
-      <th colspan="5">歯頭音</th>
-      <th colspan="5">正歯音章組</th>
       <th colspan="5">正歯音莊組</th>
-      <th colspan="4">唇音</th>
-      <th colspan="4">舌頭音</th>
-      <th colspan="4">舌上音</th>
+      <th colspan="5">正歯音章組</th>
+      <th colspan="5">歯頭音</th>
       <th colspan="4">牙音</th>
+      <th colspan="4">舌上音</th>
+      <th colspan="4">舌頭音</th>
+      <th colspan="4">唇音</th>
     </tr>
     <tr class="声母">
       ${cols.map(s => `<th>${enclosed(s)}</th>`).join('')}
