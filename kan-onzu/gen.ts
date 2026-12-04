@@ -3,7 +3,7 @@ import * as csv from "jsr:@std/csv";
 export type zi_ = { 聲母: string, 韻母: string, 等呼: string, 類: string, 開合: string, 聲調: string, }
 export type zi = { 小韻: string, 字: string, 漢音: string } & zi_
 
-const cols = [...'日來以云影匣曉邪心從清精常書船昌章俟生崇初莊明並滂幫泥定透端娘澄徹知疑群溪見'];
+const cols = [...'日來以云影匣曉邪心從清精船書常昌章俟生崇初莊明並滂幫泥定透端娘澄徹知疑群溪見'];
 
 const main = async () => {
     const data = csv.parse(await Deno.readTextFile("data.csv"), { skipFirstRow: true, strip: true }) as zi[];
