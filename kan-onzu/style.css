@@ -4,6 +4,21 @@ body {
     padding-bottom: 100dvh;
 }
 
+@font-face {
+    font-family: "Jigmo";
+    src: url("./Jigmo-subset.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Jigmo";
+    src: url("./Jigmo2-subset.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Jigmo";
+    src: url("./Jigmo3-subset.woff2") format("woff2");
+}
+
 .転図 {
     line-height: 1.8;
     border-collapse: collapse;
@@ -21,6 +36,7 @@ body {
     border-width: 0;
     width: 2em;
     height: 2em;
+    font-family: "Jigmo", sans-serif;
 }
 
 .転図 tbody th {
