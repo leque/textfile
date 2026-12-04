@@ -195,13 +195,14 @@ body {
 
 .section-nav a,
 .section-nav span {
-    display: inline-block;
-    min-width: 24px;
-    min-height: 24px;
-    text-align: center;
+    display: inline-flex;
+    min-width: 32px;
+    min-height: 32px;
+    align-items: center;
+    justify-content: center;
 }
 
 .section-nav {
     display: flex;
-    gap: 4px;
+    gap: 8px;
 }
