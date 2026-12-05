@@ -86,9 +86,10 @@ ${makeTbody(開合, 韻, 韻母s, '四')}
 </head>
 <body>
   <h1>漢音図</h1>
-  <p>
-    <a href="https://github.com/leque/textfile/tree/master/kan-on-all">https://github.com/leque/textfile/tree/master/kan-on-all</a>の日本漢音データを韻図上に表示したものです。
-  </p>
+  <ul>
+    <li><a href="https://github.com/leque/textfile/tree/master/kan-on-all">https://github.com/leque/textfile/tree/master/kan-on-all</a>の日本漢音データを韻図上に表示したものです。</li>
+    <li>使用フォント：<a href="https://kamichikoichi.github.io/jigmo/">Jigmoフォント</a></li>
+  </ul>
 `);
     const tbl: [string, string, string, string[]][] = [
         ['通', '東', '開', [...'東董送屋']],
