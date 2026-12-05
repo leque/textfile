@@ -1,4 +1,5 @@
 body {
+    font-family : serif;
     /* スクロール用に余白を確保 */
     padding-bottom: 100vh;
     padding-bottom: 100dvh;
@@ -42,6 +43,7 @@ body {
     border-width: 0 1px;
 }
 
+.声母, .韻母,
 .転図 tbody td {
     font-family: "Jigmo", sans-serif;
 }
