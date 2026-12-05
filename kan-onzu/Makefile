@@ -19,7 +19,7 @@ jigmo-fonts: $(JIGMO_WOFF2)
 		--flavor=woff2 \
 		--output-file=$@
 
-unicodes.txt: extract.ts data.csv
+unicodes.txt: extract.ts gen.ts data.csv
 	deno run --allow-read --allow-write extract.ts
 
 clean:
