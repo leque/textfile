@@ -6,6 +6,7 @@ SELECT
   z.`等呼`,
   z.`開合`,
   z.`聲調`,
+  z.`聲符`,
   k.`漢音`
 FROM
   `../kan-on-all/廣韻小韻日本漢音表.csv` AS k
