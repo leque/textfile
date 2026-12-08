@@ -1,26 +1,38 @@
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="utf-8" />
-    <title>中古音/秦音/日本漢音対照表</title>
-    <link rel="stylesheet" type="text/css" href="./style.css" />
-    <style type="text/css">
-    </style>
-    <script src="kan-on.js">
-    </script>
-  </head>
-  <body>
-    <h1>中古音/秦音/日本漢音対照表</h1>
-    <ul>
-      <li>『帰納と演繹とのはざまに揺れ動く字音仮名遣いを論ず&mdash;字音仮名遣い入門&mdash;』（沼本克明、汲古書院、2014年）[1] pp. 235&ndash;244を参考に中古音、秦音、日本漢音の対応関係をまとめた。</li>
-      <li>㋐㋑㋒㋓㋔はそれぞれア段の直音、イ段の直音、……を表す。</li>
-      <li>[1] で体裁の不統一な部分を統一した。
-        例えば、尤<sub>三</sub><small>（唇音）</small>が遇摂側にのみ含まれ流摂には含まれないのを両方に記載するようにした、声母によって行を分ける場合と分けない場合があるのをできる限り分割するようにした、等。</li>
-      <li>表中の韻目をクリックすると、同一の韻目のセルをハイライトする。ハイライトされたセルを再度クリックするとハイライトが解除される。</li>
-      <li>中古音から<a href="http://suzukish.s252.xrea.com/search/inkyo/index.php">Web韻圖</a>へのリンクを張った。リンク先は、韻目、等呼、開合、声母が一致し、音の類推しやすい小韻を適当に選んだ。</li>
-      <li>[1] で「？」となっている字音を韻図と『新字源 改訂新版』（角川書店、2018再版）を参考におぎなった。また、おぎなった字音には*を付した。</li>
-    </ul>
-    <div class="table-container">
+
+<head>
+  <meta charset="utf-8" />
+  <title>中古音/秦音/日本漢音対照表</title>
+  <link rel="stylesheet" type="text/css" href="./style.css" />
+  <style type="text/css">
+  </style>
+  <script src="kan-on.js" defer>
+  </script>
+</head>
+
+<body>
+  <div class="highlight-indicator" aria-hidden="true">
+    <span class="up">▲</span>
+    <span class="track"></span>
+    <span class="down">▼</span>
+</div>
+  <h1>中古音/秦音/日本漢音対照表</h1>
+  <ul>
+    <li>『帰納と演繹とのはざまに揺れ動く字音仮名遣いを論ず&mdash;字音仮名遣い入門&mdash;』（沼本克明、汲古書院、2014年）[1] pp. 235&ndash;244を参考に中古音、秦音、日本漢音の対応関係をまとめた。
+    </li>
+    <li>㋐㋑㋒㋓㋔はそれぞれア段音、イ段音、……を表す。</li>
+    <li>[1] で体裁の不統一な部分を統一した。
+      例えば、尤<sub>三</sub><small>（唇音）</small>が遇摂側にのみ含まれ流摂には含まれないのを両方に記載するようにした、声母によって行を分ける場合と分けない場合があるのをできる限り分割するようにした、等。
+    </li>
+    <li>表中の韻目をクリックすると、同一の韻目のセルをハイライトする。ハイライトされたセルを再度クリックするとハイライトが解除される。</li>
+    <li>同様に、日本漢音をクリックすると同形の漢音をハイライトする。画面外にハイライトされているものがある場合は画面右端にその方向（上下）を表示する。</li>
+    <li>中古音から<a
+        href="http://suzukish.s252.xrea.com/search/inkyo/index.php">Web韻圖</a>へのリンクを張った。リンク先は、韻目、等呼、開合、声母が一致し、音の類推しやすい小韻を適当に選んだ。
+    </li>
+    <li>[1] で「？」となっている字音を韻図と『新字源 改訂新版』（角川書店、2018再版）を参考におぎなった。また、おぎなった字音には*を付した。</li>
+  </ul>
+  <div class="table-container">
     <table>
       <thead>
         <tr>
@@ -37,8 +49,8 @@
           <td rowspan="8">通摂</td>
           <td class="東 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/洪">東</a></td>
           <td rowspan="2" class="冬 韻">冬</td>
-          <td rowspan="2">㋔ウ</td>
-          <td rowspan="2">㋔ク</td>
+          <td rowspan="2"><span class="漢音形 ㋔ウ">㋔ウ</span></td>
+          <td rowspan="2"><span class="漢音形 ㋔ク">㋔ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -48,42 +60,44 @@
           <td class="dummy"></td>
           <td class="東 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/戎">東<sub>三</sub></a></td>
           <td class="東 韻">東<sub>三</sub></td>
-          <td>㋑ウ</td>
-          <td>㋑ク</td>
+          <td><span class="漢音形 ㋑ウ">㋑ウ</span></td>
+          <td><span class="漢音形 ㋑ク">㋑ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td class="東 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/豐">東<sub>三</sub><small>（唇音）</small></a></td>
+          <td class="東 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/豐">東<sub>三</sub><small>（唇音）</small></a></td>
           <td rowspan="2" class="東 韻">東<sub>三</sub><small>（唇音）</small></td>
-          <td>㋒ウ<br />㋔ウ</td>
-          <td>㋒ク<br />㋔ク</td>
+          <td><span class="漢音形 ㋒ウ">㋒ウ</span><br /><span class="漢音形 ㋔ウ">㋔ウ</span></td>
+          <td><span class="漢音形 ㋒ク">㋒ク</span><br /><span class="漢音形 ㋔ク">㋔ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td class="鐘 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/逢">鐘<sub>三</sub><small>（唇音）</small></a></td>
-          <td>㋔ウ</td>
+          <td class="鐘 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/逢">鐘<sub>三</sub><small>（唇音）</small></a></td>
+          <td><span class="漢音形 ㋔ウ">㋔ウ</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="東 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/融">東<sub>四</sub></a></td>
           <td class="東 韻">東<sub>四</sub></td>
-          <td>㋑ウ</td>
-          <td>㋑ク</td>
+          <td><span class="漢音形 ㋑ウ">㋑ウ</span></td>
+          <td><span class="漢音形 ㋑ク">㋑ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="鐘 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/恭">鐘<sub>三</sub></a></td>
           <td class="鐘 韻">鐘<sub>三</sub></td>
-          <td>ク<small class="wi-we">ヰ</small>ョウ</td>
-          <td>ク<small class="wi-we">ヰ</small>ョク</td>
+          <td><span class="漢音形 ㋑ョウ">ク<small class="wi-we">ヰ</small>ョウ</span></td>
+          <td><span class="漢音形 ㋑ョク">ク<small class="wi-we">ヰ</small>ョク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="鐘 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/容">鐘<sub>四</sub></a></td>
           <td class="鐘 韻">鐘<sub>四</sub></td>
-          <td>㋑ョウ</td>
-          <td>㋑ョク</td>
+          <td><span class="漢音形 ㋑ョウ">㋑ョウ</span></td>
+          <td><span class="漢音形 ㋑ョク">㋑ョク</span></td>
         </tr>
       </tbody>
       <tbody>
@@ -92,8 +106,8 @@
           <td>江摂</td>
           <td class="江 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/雙">江</a></td>
           <td class="江 韻">江</td>
-          <td>㋐ウ</td>
-          <td>㋐ク</td>
+          <td><span class="漢音形 ㋐ウ">㋐ウ</span></td>
+          <td><span class="漢音形 ㋐ク">㋐ク</span></td>
         </tr>
       </tbody>
       <tbody>
@@ -102,7 +116,7 @@
           <td rowspan="12">止摂</td>
           <td class="支 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/皮">支<sub>三</sub></a></td>
           <td rowspan="4" class="脂 韻">脂<sub>三</sub></td>
-          <td rowspan="4">㋑</td>
+          <td rowspan="4"><span class="漢音形 ㋑">㋑</span></td>
           <td rowspan="4">-</td>
         </tr>
         <tr>
@@ -122,7 +136,7 @@
           <td class="dummy"></td>
           <td class="支 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/移">支<sub>四</sub></a></td>
           <td rowspan="3" class="脂 韻">脂<sub>四</sub></td>
-          <td rowspan="3">㋑</td>
+          <td rowspan="3"><span class="漢音形 ㋑">㋑</span></td>
           <td rowspan="3">-</td>
         </tr>
         <tr>
@@ -138,7 +152,11 @@
           <td class="dummy"></td>
           <td class="支 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/危">支<sub>三合</sub></a></td>
           <td rowspan="3" class="脂 韻">脂<sub>三合</sub></td>
-          <td rowspan="3">ヒ<br />ク<small class="wi-we">ヰ</small><br />ヰ</td>
+          <td rowspan="3">
+            <span class="漢音形 ㋑">ヒ</span><br />
+            <span class="漢音形 ㋑">ク<small class="wi-we">ヰ</small></span><br />
+            <span class="漢音形 ㋑">ヰ</span>
+          </td>
           <td rowspan="3">-</td>
         </tr>
         <tr>
@@ -154,7 +172,12 @@
           <td class="dummy"></td>
           <td class="支 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/隨">支<sub>四合</sub></a></td>
           <td rowspan="2" class="脂 韻">脂<sub>四合</sub></td>
-          <td rowspan="2">ツイ<br />スイ<br />ク<small class="wi-we">ヰ</small><br />ヰ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋒イ">ツイ</span><br />
+            <span class="漢音形 ㋒イ">スイ</span><br />
+            <span class="漢音形 ㋑">ク<small class="wi-we">ヰ</small></span><br />
+            <span class="漢音形 ㋑">ヰ</span>
+          </td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -168,7 +191,7 @@
           <td rowspan="7">遇摂</td>
           <td class="模 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/盧">模</a></td>
           <td rowspan="2" class="模 韻">模</td>
-          <td rowspan="2">㋔</td>
+          <td rowspan="2"><span class="漢音形 ㋔">㋔</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -179,21 +202,21 @@
           <td class="dummy"></td>
           <td class="魚 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/虚">魚<sub>三</sub></a></td>
           <td class="魚 韻">魚<sub>三</sub></td>
-          <td>㋑ョ</td>
+          <td><span class="漢音形 ㋑ョ">㋑ョ</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="魚 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/徐">魚<sub>四</sub></a></td>
           <td class="魚 韻">魚<sub>四</sub></td>
-          <td>㋑ョ</td>
+          <td><span class="漢音形 ㋑ョ">㋑ョ</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="虞 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/于">虞<sub>三</sub></a></td>
           <td rowspan="2" class="虞 韻">虞<sub>三</sub></td>
-          <td rowspan="2">㋒</td>
+          <td rowspan="2"><span class="漢音形 ㋒">㋒</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -204,7 +227,13 @@
           <td class="dummy"></td>
           <td class="虞 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/須">虞<sub>四</sub></a></td>
           <td class="虞 韻">虞<sub>四</sub></td>
-          <td>㋑ウ<br />（ス）<br />（シュ）<br />（ユ）<br />（ユウ）</td>
+          <td>
+            <span class="漢音形 ㋑ウ">㋑ウ</span><br />
+            <span class="漢音形 ㋒">（ス）</span><br />
+            <span class="漢音形 ㋑ュ">（シュ）</span><br />
+            <span class="漢音形 ㋒">（ユ）</span><br />
+            <span class="漢音形 ㋒ウ">（ユウ）</span>
+          </td>
           <td>-</td>
         </tr>
       </tbody>
@@ -215,7 +244,7 @@
           <td rowspan="20">蟹摂</td>
           <td class="咍 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/來">咍</a></td>
           <td rowspan="2" class="咍 韻">咍</td>
-          <td rowspan="2">㋐イ</td>
+          <td rowspan="2"><span class="漢音形 ㋐イ">㋐イ</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -226,7 +255,10 @@
           <td class="dummy"></td>
           <td class="灰 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/雷">灰</a></td>
           <td rowspan="2" class="灰 韻">灰</td>
-          <td rowspan="2">㋐イ<br />クヮイ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋐イ">㋐イ</span><br />
+            <span class="漢音形 ㋐イ">クヮイ</span>
+          </td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -238,7 +270,7 @@
           <td class="dummy"></td>
           <td class="皆 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/埋">皆</a></td>
           <td rowspan="3" class="佳 韻">佳</td>
-          <td rowspan="3">㋐イ</td>
+          <td rowspan="3"><span class="漢音形 ㋐イ">㋐イ</span></td>
           <td rowspan="3">-</td>
         </tr>
         <tr>
@@ -252,7 +284,7 @@
         <tr>
           <td class="dummy"></td>
           <td class="麻 韻"><span class="越摂">麻</span></td>
-          <td>㋐</td>
+          <td><span class="漢音形 ㋐">㋐</span></td>
           <td>-</td>
         </tr>
 
@@ -260,7 +292,7 @@
           <td class="dummy"></td>
           <td class="皆 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/懷">皆<sub>合</sub></a></td>
           <td rowspan="3" class="佳 韻">佳<sub>合</sub></td>
-          <td rowspan="3">㋐イ</td>
+          <td rowspan="3"><span class="漢音形 ㋐イ">㋐イ</span></td>
           <td rowspan="3">-</td>
         </tr>
         <tr>
@@ -269,12 +301,16 @@
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td rowspan="2" class="佳 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/咼">佳<sub>合</sub></a></td>
+          <td rowspan="2" class="佳 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/咼">佳<sub>合</sub></a>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="麻 韻"><span class="越摂">麻<sub>合</sub></span></td>
-          <td>㋐<br />クヮ</td>
+          <td>
+            <span class="漢音形 ㋐">㋐</span><br />
+            <span class="漢音形 ㋐">クヮ</span>
+          </td>
           <td>-</td>
         </tr>
 
@@ -282,7 +318,10 @@
           <td class="dummy"></td>
           <td class="祭 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/例">祭<sub>三</sub></a></td>
           <td rowspan="2" class="祭 韻">祭<sub>三</sub></td>
-          <td rowspan="2">㋓イ*<br />ガイ*</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓イ">㋓イ</span>*<br />
+            <span class="漢音形 ㋐イ">ガイ</span>*
+          </td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -294,7 +333,7 @@
           <td class="dummy"></td>
           <td class="祭 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/曳">祭<sub>四</sub></a></td>
           <td rowspan="2" class="祭 韻">祭<sub>四</sub></td>
-          <td rowspan="2">㋓イ</td>
+          <td rowspan="2"><span class="漢音形 ㋓イ">㋓イ</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -306,7 +345,7 @@
           <td class="dummy"></td>
           <td class="祭 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/衞">祭<sub>三合</sub></a></td>
           <td rowspan="2" class="祭 韻">祭<sub>三合</sub></td>
-          <td rowspan="2">ヱイ</td>
+          <td rowspan="2"><span class="漢音形 ㋓イ">ヱイ</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -318,7 +357,10 @@
           <td class="dummy"></td>
           <td class="祭 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/歳">祭<sub>四合</sub></a></td>
           <td rowspan="2" class="祭 韻">祭<sub>四合</sub></td>
-          <td rowspan="2">ケイ<br />ク<small class="wi-we">ヱ</small>イ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓イ">ケイ</span><br />
+            <span class="漢音形 ㋓イ">ク<small class="wi-we">ヱ</small>イ</span>
+          </td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -333,7 +375,7 @@
           <td rowspan="9">臻摂</td>
           <td class="痕 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/恩">痕</a></td>
           <td class="痕 韻">痕</td>
-          <td>㋔ン</td>
+          <td><span class="漢音形 ㋔ン">㋔ン</span></td>
           <td>-</td>
         </tr>
 
@@ -341,16 +383,16 @@
           <td class="dummy"></td>
           <td class="魂 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/昏">魂</a></td>
           <td class="魂 韻">魂</td>
-          <td>㋔ン</td>
-          <td>㋔ツ</td>
+          <td><span class="漢音形 ㋔ン">㋔ン</span></td>
+          <td><span class="漢音形 ㋔ツ">㋔ツ</span></td>
         </tr>
 
         <tr>
           <td class="dummy"></td>
           <td class="臻 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/臻">臻<sub>三</sub></a></td>
           <td rowspan="3" class="真 韻">真<sub>三</sub></td>
-          <td rowspan="3">㋑ン</td>
-          <td rowspan="3">㋑ツ<br />㋑チ</td>
+          <td rowspan="3"><span class="漢音形 ㋑ン">㋑ン</span></td>
+          <td rowspan="3"><span class="漢音形 ㋑ツ">㋑ツ</span><br /><span class="漢音形 ㋑チ">㋑チ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -365,16 +407,24 @@
           <td class="dummy"></td>
           <td class="真 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/引">真<sub>四</sub></a></td>
           <td class="真 韻">真<sub>四</sub></td>
-          <td>㋑ン</td>
-          <td>㋑ツ<br />㋑チ</td>
+          <td><span class="漢音形 ㋑ン">㋑ン</span></td>
+          <td><span class="漢音形 ㋑ツ">㋑ツ</span><br /><span class="漢音形 ㋑チ">㋑チ</span></td>
         </tr>
 
         <tr>
           <td class="dummy"></td>
           <td class="諄 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/純">諄<sub>三</sub></a></td>
           <td rowspan="2" class="諄 韻">諄<sub>三</sub></td>
-          <td rowspan="2">㋒ン<br />ク<small class="wi-we">ヰ</small>ン<br />ヰン</td>
-<td rowspan="2">㋒ツ<br />ク<small class="wi-we">ヰ</small>ツ<br />ス<small class="wi-we">ヰ</small>ツ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋒ン">㋒ン</span><br />
+            <span class="漢音形 ㋑ン">ク<small class="wi-we">ヰ</small>ン</span><br />
+            <span class="漢音形 ㋑ン">ヰン</span>
+          </td>
+          <td rowspan="2">
+            <span class="漢音形 ㋒ツ">㋒ツ</span><br />
+            <span class="漢音形 ㋑ツ">ク<small class="wi-we">ヰ</small>ツ</span><br />
+            <span class="漢音形 ㋑ツ">ス<small class="wi-we">ヰ</small>ツ</span>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -385,8 +435,22 @@
           <td class="dummy"></td>
           <td class="諄 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/旬">諄<sub>四</sub></a></td>
           <td class="諄 韻">諄<sub>四</sub></td>
-          <td>ク<small class="wi-we">ヰ</small>ン<br />ス<small class="wi-we">ヰ</small>ン<br />シ<small class="wi-we">ヰ</small>ン</br />スン<br />シュン<br />リン</td>
-          <td>㋒ツ<br />ク<small class="wi-we">ヰ</small>ツ<br />シュツ<br />チツ<br />スツ<br />リツ</td>
+          <td>
+            <span class="漢音形 ㋑ン">ク<small class="wi-we">ヰ</small>ン</span><br />
+            <span class="漢音形 ㋑ン">ス<small class="wi-we">ヰ</small>ン</span><br />
+            <span class="漢音形 ㋑ン">シ<small class="wi-we">ヰ</small>ン</span></br />
+            <span class="漢音形 ㋒ン">スン</span><br />
+            <span class="漢音形 ㋑ュン">シュン</span><br />
+            <span class="漢音形 ㋑ン">リン</span>
+          </td>
+          <td>
+            <span class="漢音形 ㋒ツ">㋒ツ</span><br />
+            <span class="漢音形 ㋑ツ">ク<small class="wi-we">ヰ</small>ツ</span><br />
+            <span class="漢音形 ㋑ュツ">シュツ</span><br />
+            <span class="漢音形 ㋑ツ">チツ</span><br />
+            <span class="漢音形 ㋒ツ">スツ</span><br />
+            <span class="漢音形 ㋑ツ">リツ</span>
+          </td>
         </tr>
       </tbody>
     </table>
@@ -407,8 +471,8 @@
           <td rowspan="15">山摂</td>
           <td class="山 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/閑">山</a></td>
           <td rowspan="2" class="刪 韻">刪</td>
-          <td rowspan="2">㋐ン</td>
-          <td rowspan="2">㋐ツ<br />㋐チ</td>
+          <td rowspan="2"><span class="漢音形 ㋐ン">㋐ン</span></td>
+          <td rowspan="2"><span class="漢音形 ㋐ツ">㋐ツ</span><br /><span class="漢音形 ㋐チ">㋐チ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -419,8 +483,16 @@
           <td class="dummy"></td>
           <td class="山 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/幻">山<sub>合</sub></a></td>
           <td rowspan="3" class="刪 韻">刪<sub>合</sub></td>
-          <td rowspan="3">㋐ン<br />クヮン</td>
-          <td rowspan="3">㋐ツ<br />クヮツ<br />（カチ）<br />（カツ）</td>
+          <td rowspan="3">
+            <span class="漢音形 ㋐ン">㋐ン</span><br />
+            <span class="漢音形 ㋐ン">クヮン</span>
+          </td>
+          <td rowspan="3">
+            <span class="漢音形 ㋐ツ">㋐ツ</span><br />
+            <span class="漢音形 ㋐ツ">クヮツ</span><br />
+            <span class="漢音形 ㋐チ">（カチ）</span><br />
+            <span class="漢音形 ㋐ツ">（カツ）</span>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -428,15 +500,16 @@
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td class="元 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/煩">元<sub>合</sub><small>（唇音）</small></a></td>
+          <td class="元 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/煩">元<sub>合</sub><small>（唇音）</small></a></td>
         </tr>
 
         <tr>
           <td class="dummy"></td>
           <td class="元 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/軒">元<sub>三</sub></a></td>
           <td rowspan="2" class="仙 韻">仙<sub>三</sub></td>
-          <td rowspan="2">㋓ン</td>
-          <td rowspan="2">㋓ツ<br />㋓チ</td>
+          <td rowspan="2"><span class="漢音形 ㋓ン">㋓ン</span></td>
+          <td rowspan="2"><span class="漢音形 ㋓ツ">㋓ツ</span><br /><span class="漢音形 ㋓チ">㋓チ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -445,10 +518,17 @@
 
         <tr>
           <td class="dummy"></td>
-          <td class="元 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/袁">元<sub>三合</sub><small>（唇音以外）</small></a></td>
+          <td class="元 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/袁">元<sub>三合</sub><small>（唇音以外）</small></a></td>
           <td rowspan="2" class="仙 韻">仙<sub>三合</sub></td>
-          <td rowspan="2">㋓ン<br />ク<small class="wi-we">ヱ</small>ン</td>
-          <td rowspan="2">㋓ツ<br />ク<small class="wi-we">ヱ</small>ツ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓ン">㋓ン</span><br />
+            <span class="漢音形 ㋓ン">ク<small class="wi-we">ヱ</small>ン</span>
+          </td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓ツ">㋓ツ</span><br />
+            <span class="漢音形 ㋓ツ">ク<small class="wi-we">ヱ</small>ツ</span>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -459,8 +539,8 @@
           <td class="dummy"></td>
           <td class="仙 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/延">仙<sub>四</sub></a></td>
           <td rowspan="2" class="仙 韻">仙<sub>四</sub></td>
-          <td rowspan="2">㋓ン</td>
-          <td rowspan="2">㋓ツ<br />㋓チ</td>
+          <td rowspan="2"><span class="漢音形 ㋓ン">㋓ン</span></td>
+          <td rowspan="2"><span class="漢音形 ㋓ツ">㋓ツ</span><br /><span class="漢音形 ㋓チ">㋓チ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -471,8 +551,15 @@
           <td class="dummy"></td>
           <td class="仙 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/沿">仙<sub>四合</sub></a></td>
           <td rowspan="2" class="仙 韻">仙<sub>四合</sub></td>
-          <td rowspan="2">㋓ン<br />ク<small class="wi-we">ヱ</small>ン</td>
-          <td rowspan="2">㋓ツ<br />㋓チ<br />ク<small class="wi-we">ヱ</small>ツ*</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓ン">㋓ン</span><br />
+            <span class="漢音形 ㋓ン">ク<small class="wi-we">ヱ</small>ン</span>
+          </td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓ツ">㋓ツ</span><br />
+            <span class="漢音形 ㋓チ">㋓チ</span><br />
+            <span class="漢音形 ㋓ツ">ク<small class="wi-we">ヱ</small>ツ</span>*
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -483,16 +570,23 @@
           <td class="dummy"></td>
           <td class="寒 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/蘭">寒</a></td>
           <td class="寒 韻">寒</td>
-          <td>㋐ン</td>
-          <td>㋐ツ</td>
+          <td><span class="漢音形 ㋐ン">㋐ン</span></td>
+          <td><span class="漢音形 ㋐ツ">㋐ツ</span></td>
         </tr>
 
         <tr>
           <td class="dummy"></td>
           <td class="桓 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/椀">桓</a></td>
           <td class="桓 韻">桓</td>
-          <td>㋐ン<br />クヮン</td>
-          <td>㋐ツ<br />アチ<br />クヮツ</td>
+          <td>
+            <span class="漢音形 ㋐ン">㋐ン</span><br />
+            <span class="漢音形 ㋐ン">クヮン</span>
+          </td>
+          <td>
+            <span class="漢音形 ㋐ツ">㋐ツ</span><br />
+            <span class="漢音形 ㋐チ">アチ</span><br />
+            <span class="漢音形 ㋐ツ">クヮツ</span>
+          </td>
         </tr>
       </tbody>
 
@@ -502,27 +596,27 @@
           <td rowspan="6">效摂</td>
           <td class="豪 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/勞">豪</a></td>
           <td rowspan="2" class="豪 韻">豪</td>
-          <td>㋐ウ</td>
+          <td><span class="漢音形 ㋐ウ">㋐ウ</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="豪 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/毛">豪<small>（唇音）</small></a></td>
-          <td>㋔ウ</td>
+          <td><span class="漢音形 ㋔ウ">㋔ウ</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="肴 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/拗">肴</a></td>
           <td class="肴 韻">肴</td>
-          <td>㋐ウ</td>
+          <td><span class="漢音形 ㋐ウ">㋐ウ</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="宵 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/妖">宵<sub>三</sub></a></td>
           <td class="宵 韻">宵<sub>三</sub></td>
-          <td>㋓ウ</td>
+          <td><span class="漢音形 ㋓ウ">㋓ウ</span></td>
           <td>-</td>
         </tr>
 
@@ -530,7 +624,7 @@
           <td class="dummy"></td>
           <td class="宵 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/遥">宵<sub>四</sub></a></td>
           <td rowspan="2" class="宵 韻">宵<sub>四</sub></td>
-          <td rowspan="2">㋓ウ</td>
+          <td rowspan="2"><span class="漢音形 ㋓ウ">㋓ウ</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -545,14 +639,17 @@
           <td rowspan="3">果摂</td>
           <td class="歌 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/羅">歌</a></td>
           <td class="歌 韻">歌</td>
-          <td>㋐</td>
+          <td><span class="漢音形 ㋐">㋐</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="戈 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/伽">戈</a></td>
           <td rowspan="2" class="戈 韻">戈</td>
-          <td rowspan="2">㋐<br />クヮ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋐">㋐</span><br />
+            <span class="漢音形 ㋐">クヮ</span>
+          </td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -567,7 +664,7 @@
           <td rowspan="5">仮摂</td>
           <td class="麻 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/下">麻</a></td>
           <td rowspan="2" class="麻 韻">麻</td>
-          <td rowspan="2">㋐</td>
+          <td rowspan="2"><span class="漢音形 ㋐">㋐</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -579,7 +676,10 @@
           <td class="dummy"></td>
           <td class="麻 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/華">麻<sub>合</sub></a></td>
           <td rowspan="2" class="麻 韻">麻<sub>合</sub></td>
-          <td rowspan="2">クヮ<br />ワ</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋐">クヮ</span><br />
+            <span class="漢音形 ㋐">ワ</span>
+          </td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -591,7 +691,10 @@
           <td class="dummy"></td>
           <td class="麻 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/邪">麻<sub>四</sub></a></td>
           <td class="麻 韻">麻<sub>四</sub></td>
-          <td>㋑ャ<br />ヤ</td>
+          <td>
+            <span class="漢音形 ㋑ャ">㋑ャ</span><br />
+            <span class="漢音形 ㋐">ヤ</span>
+          </td>
           <td>-</td>
         </tr>
       </tbody>
@@ -602,44 +705,58 @@
           <td rowspan="7">宕摂</td>
           <td class="唐 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/郎">唐</a></td>
           <td rowspan="3" class="唐 韻">唐</td>
-          <td rowspan="3">㋐ウ</td>
-          <td rowspan="3">㋐ク</td>
+          <td rowspan="3"><span class="漢音形 ㋐ウ">㋐ウ</span></td>
+          <td rowspan="3"><span class="漢音形 ㋐ク">㋐ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td class="陽 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/方">陽<sub>三</sub><small>（唇音）</small></a></td>
+          <td class="陽 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/方">陽<sub>三</sub><small>（唇音）</small></a></td>
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td class="陽 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/霜">陽<sub>三</sub><small>（歯音二等）</small></a></td>
+          <td class="陽 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/霜">陽<sub>三</sub><small>（歯音二等）</small></a></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="唐 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/黄">唐<sub>合</sub></a></td>
           <td class="唐 韻">唐<sub>合</sub></td>
-          <td>クヮウ</td>
-          <td>クヮク</td>
+          <td><span class="漢音形 ㋐ウ">クヮウ</span></td>
+          <td><span class="漢音形 ㋐ク">クヮク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="陽 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/良">陽<sub>三</sub></a></td>
           <td class="陽 韻">陽<sub>三</sub></td>
-          <td>㋑ャウ<br />サウ</td>
-          <td>㋑ャク<br />サク</td>
+          <td>
+            <span class="漢音形 ㋑ャウ">㋑ャウ</span><br />
+            <span class="漢音形 ㋐ウ">サウ</span>
+          </td>
+          <td>
+            <span class="漢音形 ㋑ャク">㋑ャク</span><br />
+            <span class="漢音形 ㋐ク">サク</span>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="陽 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/王">陽<sub>三合</sub></a></td>
           <td class="陽 韻">陽<sub>三合</sub></td>
-          <td>ク<small class="wi-we">ヰ</small>ャウ<br />ワウ</td>
-          <td>ク<small class="wi-we">ヰ</small>ャク<br />ワク</td>
+          <td>
+            <span class="漢音形 ㋑ャウ">ク<small class="wi-we">ヰ</small>ャウ</span><br />
+            <span class="漢音形 ㋐ウ">ワウ</span>
+          </td>
+          <td>
+            <span class="漢音形 ㋑ャク">ク<small class="wi-we">ヰ</small>ャク</span><br />
+            <span class="漢音形 ㋐ク">ワク</span>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="陽 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/陽">陽<sub>四</sub></a></td>
           <td class="陽 韻">陽<sub>四</sub></td>
-          <td>㋑ャウ</td>
-          <td>㋑ャク</td>
+          <td><span class="漢音形 ㋑ャウ">㋑ャウ</span></td>
+          <td><span class="漢音形 ㋑ャク">㋑ャク</span></td>
         </tr>
       </tbody>
 
@@ -649,8 +766,8 @@
           <td rowspan="10">梗摂</td>
           <td class="庚 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/盲">庚</a></td>
           <td rowspan="2" class="庚 韻">庚</td>
-          <td rowspan="2">㋐ウ</td>
-          <td rowspan="2">㋐ク</td>
+          <td rowspan="2"><span class="漢音形 ㋐ウ">㋐ウ</span></td>
+          <td rowspan="2"><span class="漢音形 ㋐ク">㋐ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -661,8 +778,11 @@
           <td class="dummy"></td>
           <td class="庚 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/礦">庚<sub>合</sub></a></td>
           <td rowspan="2" class="庚 韻">庚<sub>合</sub></td>
-          <td rowspan="2">クヮウ<br />ワウ</td>
-          <td rowspan="2">クヮク</td>
+          <td rowspan="2">
+            <span class="漢音形 ㋐ウ">クヮウ</span><br />
+            <span class="漢音形 ㋐ウ">ワウ</span>
+          </td>
+          <td rowspan="2"><span class="漢音形 ㋐ク">クヮク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -673,15 +793,18 @@
           <td class="dummy"></td>
           <td class="庚 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/影">庚<sub>三</sub></a></td>
           <td class="庚 韻">庚<sub>三</sub></td>
-          <td>㋓イ</td>
-          <td>㋓キ</td>
+          <td><span class="漢音形 ㋓イ">㋓イ</span></td>
+          <td><span class="漢音形 ㋓キ">㋓キ</span></td>
         </tr>
 
         <tr>
           <td class="dummy"></td>
           <td class="庚 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/榮">庚<sub>三合</sub></a></td>
           <td class="庚 韻">庚<sub>三合</sub></td>
-          <td>ク<small class="wi-we">ヱ</small>イ<br />ヱイ</td>
+          <td>
+            <span class="漢音形 ㋓イ">ク<small class="wi-we">ヱ</small>イ</span><br />
+            <span class="漢音形 ㋓イ">ヱイ</span>
+          </td>
           <td>？</td>
         </tr>
 
@@ -689,8 +812,8 @@
           <td class="dummy"></td>
           <td class="清 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/盈">清<sub>四</sub></a></td>
           <td rowspan="2" class="清 韻">清<sub>四</sub></td>
-          <td rowspan="2">㋓イ</td>
-          <td rowspan="2">㋓キ</td>
+          <td rowspan="2"><span class="漢音形 ㋓イ">㋓イ</span></td>
+          <td rowspan="2"><span class="漢音形 ㋓キ">㋓キ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -701,8 +824,11 @@
           <td class="dummy"></td>
           <td class="清 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/營">清<sub>四合</sub></a></td>
           <td rowspan="2" class="清 韻">清<sub>四合</sub></td>
-          <td rowspan="2">㋓イ</td>
-          <td rowspan="2">㋓キ*<br />ク<small class="wi-we">ヱ</small>キ*</td>
+          <td rowspan="2"><span class="漢音形 ㋓イ">㋓イ</span></td>
+          <td rowspan="2">
+            <span class="漢音形 ㋓キ">㋓キ</span>*<br />
+            <span class="漢音形 ㋓キ">ク<small class="wi-we">ヱ</small>キ</span>*
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -716,26 +842,28 @@
           <td rowspan="7">流摂</td>
           <td class="候 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/母">候<small>（明母字）</a></td>
           <td class="模 韻"><span class="越摂">模</span></td>
-          <td>㋔</td>
+          <td><span class="漢音形 ㋔">㋔</span></td>
           <td>-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="候 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/樓">候</a></td>
           <td rowspan="2" class="候 韻">候</td>
-          <td rowspan="2">㋔ウ</td>
+          <td rowspan="2"><span class="漢音形 ㋔ウ">㋔ウ</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
           <td class="dummy"></td>
-          <td class="尤 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/謀">尤<sub>三</sub><small>（明母字）</small></a></td>
+          <td class="尤 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/謀">尤<sub>三</sub><small>（明母字）</small></a></td>
         </tr>
 
         <tr>
           <td class="dummy"></td>
-          <td class="尤 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/浮">尤<sub>三</sub><small>（唇音）</small></a></td>
+          <td class="尤 韻"><a
+              href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/浮">尤<sub>三</sub><small>（唇音）</small></a></td>
           <td rowspan="1"><span class="越摂">虞<sub>三</sub></span></td>
-          <td rowspan="1">㋒</td>
+          <td rowspan="1"><span class="漢音形 ㋒">㋒</span></td>
           <td rowspan="1">-</td>
         </tr>
 
@@ -743,7 +871,7 @@
           <td class="dummy"></td>
           <td class="尤 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/柔">尤<sub>三</sub></a></td>
           <td class="尤 韻">尤<sub>三</sub></td>
-          <td>㋑ウ</td>
+          <td><span class="漢音形 ㋑ウ">㋑ウ</span></td>
           <td>-</td>
         </tr>
 
@@ -751,7 +879,7 @@
           <td class="dummy"></td>
           <td class="尤 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/囚">尤<sub>四</sub></a></td>
           <td rowspan="2" class="尤 韻">尤<sub>四</sub></td>
-          <td rowspan="2">㋑ウ</td>
+          <td rowspan="2"><span class="漢音形 ㋑ウ">㋑ウ</span></td>
           <td rowspan="2">-</td>
         </tr>
         <tr>
@@ -766,15 +894,15 @@
           <td rowspan="2">深摂</td>
           <td class="侵 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/深">侵<sub>三</sub></a></td>
           <td class="侵 韻">侵<sub>三</sub></td>
-          <td>㋑ム</td>
-          <td>㋑フ</td>
+          <td><span class="漢音形 ㋑ム">㋑ム</span></td>
+          <td><span class="漢音形 ㋑フ">㋑フ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="侵 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/尋">侵<sub>四</sub></a></td>
           <td class="侵 韻">侵<sub>四</sub></td>
-          <td>㋑ム</td>
-          <td>㋑フ</td>
+          <td><span class="漢音形 ㋑ム">㋑ム</span></td>
+          <td><span class="漢音形 ㋑フ">㋑フ</span></td>
         </tr>
       </tbody>
 
@@ -784,8 +912,8 @@
           <td rowspan="10">咸摂</td>
           <td class="覃 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/含">覃</a></td>
           <td rowspan="2" class="覃 韻">覃</td>
-          <td rowspan="2">㋐ム</td>
-          <td rowspan="2">㋐フ</td>
+          <td rowspan="2"><span class="漢音形 ㋐ム">㋐ム</span></td>
+          <td rowspan="2"><span class="漢音形 ㋐フ">㋐フ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -796,8 +924,8 @@
           <td class="dummy"></td>
           <td class="咸 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/咸">咸</a></td>
           <td rowspan="3" class="銜 韻">銜</td>
-          <td rowspan="3">㋐ム</td>
-          <td rowspan="3">㋐フ</td>
+          <td rowspan="3"><span class="漢音形 ㋐ム">㋐ム</span></td>
+          <td rowspan="3"><span class="漢音形 ㋐フ">㋐フ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -812,8 +940,8 @@
           <td class="dummy"></td>
           <td class="塩 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/炎">塩<sub>三</sub></a></td>
           <td rowspan="3" class="塩 韻">塩<sub>三</sub></td>
-          <td rowspan="3">㋓ム</td>
-          <td rowspan="3">㋓フ</td>
+          <td rowspan="3"><span class="漢音形 ㋓ム">㋓ム</span></td>
+          <td rowspan="3"><span class="漢音形 ㋓フ">㋓フ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -828,8 +956,8 @@
           <td class="dummy"></td>
           <td class="塩 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/鹽">塩<sub>四</sub></a></td>
           <td rowspan="2" class="塩 韻">塩<sub>四</sub></td>
-          <td rowspan="2">㋓ム</td>
-          <td rowspan="2">㋓フ</td>
+          <td rowspan="2"><span class="漢音形 ㋓ム">㋓ム</span></td>
+          <td rowspan="2"><span class="漢音形 ㋓フ">㋓フ</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
@@ -843,32 +971,45 @@
           <td rowspan="4">曽摂</td>
           <td class="登 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/僧">登</a></td>
           <td class="登 韻">登</td>
-          <td>㋔ウ</td>
-          <td>㋔ク</td>
+          <td><span class="漢音形 ㋔ウ">㋔ウ</span></td>
+          <td><span class="漢音形 ㋔ク">㋔ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="登 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/弘">登<sub>合</sub></a></td>
           <td class="登 韻">登<sub>合</sub></td>
-          <td>㋔ウ</td>
-          <td>㋔ク</td>
+          <td><span class="漢音形 ㋔ウ">㋔ウ</span></td>
+          <td><span class="漢音形 ㋔ク">㋔ク</span></td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="蒸 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/陵">蒸<sub>三</sub></a></td>
           <td class="蒸 韻">蒸<sub>乙</sub></td>
-          <td>㋑ョウ<br />ヨウ</td>
-          <td>㋑ョク<br />ヨク</td>
+          <td>
+            <span class="漢音形 ㋑ョウ">㋑ョウ</span><br />
+            <span class="漢音形 ㋔ウ">ヨウ</span>
+          </td>
+          <td>
+            <span class="漢音形 ㋑ョク">㋑ョク</span><br />
+            <span class="漢音形 ㋔ク">ヨク</span>
+          </td>
         </tr>
         <tr>
           <td class="dummy"></td>
           <td class="蒸 韻"><a href="http://suzukish.s252.xrea.com/search/inkyo/yunzi/蠅">蒸<sub>四</sub></a></td>
           <td class="蒸 韻">蒸<sub>甲</sub></td>
-          <td>㋑ョウ<br />ヨウ</td>
-          <td>㋑ョク<br />ヨク</td>
+          <td>
+            <span class="漢音形 ㋑ョウ">㋑ョウ</span><br />
+            <span class="漢音形 ㋔ウ">ヨウ</span>
+          </td>
+          <td>
+            <span class="漢音形 ㋑ョク">㋑ョク</span><br />
+            <span class="漢音形 ㋔ク">ヨク</span>
+          </td>
         </tr>
       </tbody>
     </table>
-    </div>
-  </body>
+  </div>
+</body>
+
 </html>
