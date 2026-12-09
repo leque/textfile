@@ -45,6 +45,13 @@ td {
     box-decoration-break: clone;
 }
 
+.ng-derived::after {
+    content: "レ";
+    font-size: 0.5em;
+    vertical-align: super;
+    speak: none;
+}
+
 .highlight-indicator {
     visibility: hidden;
     position: fixed;
