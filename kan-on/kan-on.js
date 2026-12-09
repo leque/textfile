@@ -38,9 +38,14 @@ function updateHighlightIndicator(elements) {
     const below = elements.some(el =>
         el.getBoundingClientRect().top > window.innerHeight
     );
+    const inside = elements.some(el => {
+        const rect = el.getBoundingClientRect();
+        return rect.bottom > 0 && rect.top < window.innerHeight;
+    });
 
     indicator.classList.toggle("has-above", above);
     indicator.classList.toggle("has-below", below);
+    indicator.classList.toggle("has-inside", inside);
 }
 
 setupHighlighter('韻', false);

@@ -93,11 +93,16 @@ td {
     width: 2px;
     background: #c7b3dc;
     border-radius: 1px;
+    visibility: hidden;
 }
 
+.highlight-indicator.has-inside .track {
+    visibility: visible;
+}
 
 .highlight-indicator.has-above,
-.highlight-indicator.has-below {
+.highlight-indicator.has-below,
+.highlight-indicator.has-inside {
     visibility: visible;
 }
 
