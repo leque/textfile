@@ -124,7 +124,7 @@ export const tbl: [string, string, string, string[]][] = [
 ] as const;
 
 const main = async () => {
-    const data = csv.parse(await Deno.readTextFile("data.csv"), { skipFirstRow: true, strip: true }) as zi[];
+    const data = csv.parse(await Deno.readTextFile(Deno.args[0]), { skipFirstRow: true, strip: true }) as zi[];
 
     const makeRow = (zs: zi[]) =>
         cols.map((c) => zs.find((zi) => zi.聲母 === c));

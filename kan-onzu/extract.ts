@@ -3,7 +3,7 @@ import { cols, tbl } from "./gen.ts";
 
 export type zi = { 字: string }
 
-const data = csv.parse(await Deno.readTextFile("data.csv"), { skipFirstRow: true, strip: true }) as zi[];
+const data = csv.parse(await Deno.readTextFile(Deno.args[0]), { skipFirstRow: true, strip: true }) as zi[];
 const chars = new Set<string>();
 
 for (const row of data) {
@@ -31,4 +31,4 @@ const unicodeList = codepoints
     .map(cp => `U+${cp.toString(16).toUpperCase()}`)
     .join("\n");
 
-await Deno.writeTextFile("unicodes.txt", unicodeList);
+await Deno.writeTextFile(Deno.args[1], unicodeList);
