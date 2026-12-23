@@ -1,8 +1,13 @@
+:root {
+    color-scheme: light dark;
+}
+
 body {
     font-family : serif;
     /* スクロール用に余白を確保 */
     padding-bottom: 100vh;
     padding-bottom: 100dvh;
+    background-color: Canvas;
 }
 
 @font-face {
@@ -123,8 +128,8 @@ body {
     box-sizing: border-box;
 
     border-radius: 50%;
-    background: black;
-    color: white;
+    background: CanvasText;
+    color: Canvas;
 
     line-height: 1;
 }
@@ -145,7 +150,7 @@ body {
     appearance: none;
     -webkit-appearance: none;
 
-    color: #212529;
+    color: ButtonText;
 
     border-color: #666;
     border-radius: 0.25rem;
@@ -175,7 +180,7 @@ body {
     overflow-y: auto;
     overscroll-behavior: contain;
 
-    background: white;
+    background: Canvas;
     border: 1px solid #ccc;
     border-radius: 0.5rem;
     box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 15%);
@@ -197,7 +202,7 @@ body {
 .section-nav a:visited,
 #menu-panel a:link,
 #menu-panel a:visited {
-    color: blue;
+    color: LinkText;
 }
 
 /* hidden 属性を確実に反映 */
@@ -206,12 +211,12 @@ body {
 }
 
 #menu-panel li.active {
-    background-color: #e8f0fe;
+    background-color: Highlight;
     font-weight: bold;
 }
 
 #menu-panel li.active {
-    box-shadow: -2rem 0 0 #e8f0fe;
+    box-shadow: -2rem 0 0 Highlight;
 }
 
 .section-nav a,
