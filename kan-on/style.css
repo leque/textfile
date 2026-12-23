@@ -1,3 +1,7 @@
+:root {
+    color-scheme: light dark;
+}
+
 body {
     padding: 2em;
 }
@@ -33,11 +37,11 @@ td {
 }
 
 .越摂 {
-    color: gray;
+    color: GrayText;
 }
 
 .my-active {
-    background-color: #e9ddf5;
+    background-color: light-dark(hsl(270, 55%, 91%), hsl(270, 20%, 41%));
 }
 
 .漢音形.my-active {
