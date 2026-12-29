@@ -22,7 +22,7 @@ $D/index.html: $D/gen.ts $D/data.csv
 
 $D/data.csv: D := $D
 $D/data.csv: $D/kan-on.sql kan-on-all/隋語廣韻全字表.csv kan-on-all/廣韻小韻日本漢音表.csv
-	csvq -r $D -s $< -f csv -o $@
+	csvq -r $D -s $< -f csv > $@
 
 %-subset.woff2: D := $D
 %-subset.woff2: %.ttf $D/unicodes.txt

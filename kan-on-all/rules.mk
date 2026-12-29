@@ -19,4 +19,4 @@ $D/日本漢音廣韻全字表.csv: \
 		$D/隋語廣韻全字表.csv \
 		$D/廣韻小韻日本漢音表.csv \
 		$D/itaiji.csv
-	csvq -r $D -s $< -f csv -o $@
+	csvq -r $D -s $< -f csv > $@
