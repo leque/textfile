@@ -11900,7 +11900,6 @@ const jaKannonRule0 = [
   {"pattern":"䁂","replacement":"カン"},
   {"pattern":"㹂","replacement":"カン"},
   {"pattern":"䦘","replacement":"カン"},
-  {"pattern":"𥇅","replacement":"ガン"},
   {"pattern":"簡","replacement":"カン"},
   {"pattern":"㶕","replacement":"カン"},
   {"pattern":"僴","replacement":"カン"},
