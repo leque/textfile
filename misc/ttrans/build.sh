@@ -3,6 +3,8 @@ deno=${deno:-deno}
 ttrans=ttrans.js
 ctrans=ctrans.js
 
+cd "$(dirname "$0")"
+
 makeRule() {
     var="$1"
     src="$2"
