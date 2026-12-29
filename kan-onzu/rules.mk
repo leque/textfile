@@ -3,7 +3,7 @@ ROOT := ..
 
 JIGMO_FONTS := $D/Jigmo $D/Jigmo2 $D/Jigmo3
 JIGMO_WOFF2 := $(addsuffix -subset.woff2,$(JIGMO_FONTS))
-TARGETS :=  $D/index.html $D/unicodes.txt $(JIGMO_WOFF2)
+TARGETS :=  $D/index.html $D/data.csv $D/unicodes.txt $(JIGMO_WOFF2)
 
 SUBDIR_ALL += $D/all
 SUBDIR_CLEAN += $D/clean
