@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
     sed -e 1d \
         -e 's/^/  {"pattern":"/' \
         -e 's/,/","replacement":"/' \
-        -e 's/$/"},/' < ../../kan-on-all/日本漢音廣韻全字表.csv
+        -e 's/$/"},/' < ../../kan-on-all/日本漢音表.csv
     echo '];'
     echo
     echo 'const jaKannonRule = compileRule(jaKannonRule0);'

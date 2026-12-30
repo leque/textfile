@@ -41,5 +41,5 @@ $D/ctrans.js: \
 	$< ctrans
 
 $D/ja-kannon-rule.js: D := $D
-$D/ja-kannon-rule.js: $D/make-ja-kannon-rule.sh kan-on-all/日本漢音廣韻全字表.csv
+$D/ja-kannon-rule.js: $D/make-ja-kannon-rule.sh kan-on-all/日本漢音表.csv
 	$<
