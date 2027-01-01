@@ -1,19 +1,20 @@
 /* usage:
-deno run --check make-cn-unihan-mandarin-rule.ts \
+deno run --check --allow-read make-cn-unihan-mandarin-rule.ts \
     path/to/Unihan/Unihan_Readings.txt \
     > cn-unihan-mandarin-rule.js
 */
-import { readLines } from 'https://deno.land/std/io/mod.ts'
+export {};
 
 type state = 'init' | 'in-header' | 'body'
 
-const readings = await Deno.open(Deno.args[0]);
+const lines = Deno.readTextFileSync(Deno.args[0]).split(/\r?\n/);
 
-const simpl2trad: Map<number, string> = new Map();
+// 読み → その読みを持つ字を並べた文字列
+const groups: Map<string, string> = new Map();
 
 let state : state = 'init';
 
-for await (const line of readLines(readings)) {
+for (const line of lines) {
     if (line === '#') {
         switch (state) {
             case 'init':
@@ -24,7 +25,7 @@ for await (const line of readLines(readings)) {
             case 'in-header':
                 state = 'body';
                 console.log(`\
-const cnUnihanMandarinRule = [`);
+const cnUnihanMandarinRule0 = expandRule([`);
                 break;
             case 'body':
                 // do nothing
@@ -38,22 +39,19 @@ const cnUnihanMandarinRule = [`);
     if (m) {
         const cp = parseInt(m[1], 16);
         const reading = m[2];
-        console.log(JSON.stringify({
-            pattern: String.fromCodePoint(cp),
-            replacement: reading,
-        }) + ",");
-        simpl2trad.set(cp, reading);
+        groups.set(reading, (groups.get(reading) ?? '') + String.fromCodePoint(cp));
     }
 }
 
-console.log("];");
+for (const group of groups) {
+    console.log("  " + JSON.stringify(group) + ",");
+}
+
+console.log("]);");
 
 console.log(`
-const cnUnihanMandarinMediaRule =  (() => {
-    const m = new Map(cnMediaRule.map(({pattern, replacement}) => [pattern, replacement]));
-    return cnUnihanMandarinRule.map(({pattern, replacement}) => ({
-        pattern,
-        replacement: m.get(replacement) ?? replacement
-    }));
-})();
-`);
+const cnUnihanMandarinRule = compileRule(cnUnihanMandarinRule0);
+
+const cnUnihanMandarinMediaRule = composeRule(cnUnihanMandarinRule, cnMediaRule);
+const cnUnihanMandarinEduRule = composeRule(cnUnihanMandarinRule, cnEduRule);
+const cnUnihanMandarinEduToneRule = composeRule(cnUnihanMandarinRule, cnEduToneRule);`);

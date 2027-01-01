@@ -18,6 +18,14 @@ const compileRule = (rule) => {
     return {pattern, replacer: (x) => mapping.get(x)};
 };
 
+// 読みの並びが同じ字をまとめた [["読み1 読み2", "字字…"], …] を、
+// 1字1音ずつの [{pattern, replacement}, …] に展開する。字ごとの音の順序は保たれる。
+const expandRule = (groups) =>
+    groups.flatMap(([replacements, chars]) =>
+        [...chars].flatMap((pattern) =>
+            replacements.split(" ").map((replacement) =>
+                ({pattern, replacement}))));
+
 const compareInt = (x, y) =>
       x > y ? 1
       : x < y ? -1
