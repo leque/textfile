@@ -41,6 +41,9 @@ $D/ctrans.js: \
 	$< ctrans
 
 $D/ja-kannon-rule.js: D := $D
-$D/ja-kannon-rule.js: $D/make-ja-kannon-rule.ts kan-on-all/日本漢音表.csv
+$D/ja-kannon-rule.js: \
+		$D/make-ja-kannon-rule.ts \
+		kan-on-all/日本漢音表.csv \
+		$D/優先漢音.csv
 	deno run --check --allow-read $^ > $@.tmp
 	mv $@.tmp $@
